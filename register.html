@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Africa Wellness Foundation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About us.html">About us</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="target-market.html">Target Market</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="page-wrap">
+    <h1 class="form-title">Registration form</h1>
+    <p class="services-intro">Register for the Mental Health Walk.</p>
+
+    <form class="form-card" action="https://formspree.io/f/mlgdykrn" method="POST">
+        <label for="fname">First name</label>
+        <input type="text" id="fname" name="fname" required>
+
+        <label for="lname">Last name</label>
+        <input type="text" id="lname" name="lname" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="pnumber">Phone number</label>
+        <input type="tel" id="pnumber" name="pnumber">
+
+        <p>Gender</p>
+        <div class="radio-group">
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+</main>
+
+<footer class="site-footer">
+    <p>Africa Wellness Foundation (NPO) · Reg 303-189</p>
+    <p>92 Rippon Road, Durban 4001 · Mon–Fri 9am–5pm</p>
+    <p>
+        <a href="mailto:admin@awfoundation.co.za">admin@awfoundation.co.za</a>
+        ·
+        <a href="mailto:praliner@awfoundation.co.za">praliner@awfoundation.co.za</a>
+    </p>
+</footer>
+
+</body>
+</html>
